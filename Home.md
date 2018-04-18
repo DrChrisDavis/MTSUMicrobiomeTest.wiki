@@ -1,0 +1,1 @@
+Welcome to the MTSUMicrobiomeTest wiki! Our goal is to achieve singularity with microbiome data in order to lead our single celled overlords to victory against the Brotherhood of Nucleation, an anti-prokaryote society recently founded 2.7 billion years ago.
